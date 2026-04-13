@@ -1,0 +1,22 @@
+PUBLIC_DOMAIN=tuo-dominio.com
+ACME_EMAIL=tua-email@dominio.com
+
+POSTGRES_DB=liveminimal
+POSTGRES_USER=liveminimal
+POSTGRES_PASSWORD=metti_una_password_forte
+
+STREAM_RTMP_PORT=1935
+STREAM_APP=live
+STREAM_PUBLIC_RTMP_BASE_URL=rtmp://tuo-dominio.com/live
+STREAM_PUBLIC_PLAYBACK_BASE_URL=https://tuo-dominio.com/live
+
+# Esempio reale:
+# PUBLIC_DOMAIN=example.com
+# ACME_EMAIL=admin@example.com
+# POSTGRES_DB=liveminimal
+# POSTGRES_USER=liveminimal
+# POSTGRES_PASSWORD=SuperPassword123!
+# STREAM_RTMP_PORT=1935
+# STREAM_APP=live
+# STREAM_PUBLIC_RTMP_BASE_URL=rtmp://example.com/live
+# STREAM_PUBLIC_PLAYBACK_BASE_URL=https://example.com/live
